@@ -35,7 +35,7 @@ GitHub Pages publie la racine de la branche `main`. Le fichier `.nojekyll` perme
 
 Dans le livre, ouvrir **À propos → Audience et confidentialité**. Le même réglage se trouve au bas du poème seul. Le choix de ce navigateur est partagé entre les pages du domaine équipées du module Onchainfinity.
 
-Le livre ne charge Google Analytics 4 qu’après accord. Les signaux de refus du navigateur sont respectés. On peut retirer son accord à tout moment. La personnalisation publicitaire et Google Signals sont désactivés.
+L’édition en ligne de *Dimanche* active Google Analytics 4 par défaut. Un refus déjà enregistré, un signal Do Not Track ou Global Privacy Control, ou une visite marquée comme interne bloque le chargement de la balise. Pour désactiver la mesure à tout moment, décocher **Autoriser la mesure d’audience**. La personnalisation publicitaire et Google Signals restent désactivés.
 
 La mesure distingue les langues, les strophes restées visibles dans le poème seul, les écoutes des trois pistes et les clics vers le portfolio et YouTube. Un saut à la fin d’une piste ne suffit pas à valider une écoute complète. Les aperçus locaux ne transmettent aucune mesure.
 

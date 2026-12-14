@@ -2,7 +2,7 @@ window.OnchainfinityAudienceCopy = {
   en: {
     title: 'Audience & privacy',
     description: 'Google Analytics receives pseudonymous data about page views, the displayed language, technical information and interactions with works. Audience cookies last up to 30 days. Advertising personalization and Google Signals are disabled. This is not anonymous measurement; Google may process data outside your country.',
-    scope: 'You can disable this measurement at any time. Your choice is stored in this browser and applies to pages on this domain using this system. It does not change the settings of other sites or external platforms.',
+    scope: 'Audience measurement is on by default for this poem. You can turn it off below at any time. We respect your browser’s privacy signals and remember your choice across pages on this domain that use the same system.',
     toggle: 'Allow audience measurement', google: 'Google privacy policy',
     on: 'Audience measurement is enabled.', off: 'Audience measurement is disabled.',
     browser: 'Measurement is disabled to respect your browser’s privacy signal.',
@@ -11,7 +11,7 @@ window.OnchainfinityAudienceCopy = {
   fr: {
     title: 'Audience et confidentialité',
     description: 'Google Analytics reçoit des données pseudonymisées sur les pages consultées, la langue affichée, des informations techniques et les interactions avec les œuvres. Les cookies de mesure durent au maximum 30 jours. La personnalisation publicitaire et Google Signals sont désactivés. Cette mesure n’est pas anonyme ; Google peut traiter les données hors de votre pays.',
-    scope: 'Vous pouvez désactiver cette mesure à tout moment. Votre choix est conservé dans ce navigateur et s’applique aux pages de ce domaine équipées de ce dispositif. Il ne modifie pas les réglages des autres sites ou des plateformes externes.',
+    scope: 'Pour ce poème, la mesure est activée par défaut. Vous pouvez la désactiver ci-dessous à tout moment. Nous respectons les signaux de refus de votre navigateur. Votre choix est enregistré dans ce navigateur pour les pages du domaine qui utilisent ce dispositif.',
     toggle: 'Autoriser la mesure d’audience', google: 'Règles de confidentialité de Google',
     on: 'La mesure d’audience est activée.', off: 'La mesure d’audience est désactivée.',
     browser: 'La mesure est désactivée pour respecter le signal de confidentialité de votre navigateur.',
@@ -29,7 +29,7 @@ window.OnchainfinityAudienceCopy = {
   it: {
     title: 'Statistiche e riservatezza',
     description: 'Google Analytics riceve dati pseudonimizzati sulle pagine visitate, la lingua visualizzata, informazioni tecniche e interazioni con le opere. I cookie di misurazione durano al massimo 30 giorni. La personalizzazione degli annunci e Google Signals sono disattivati. La misurazione non è anonima; Google può trattare i dati al di fuori del tuo paese.',
-    scope: 'Puoi disattivare la misurazione in qualsiasi momento. La scelta viene conservata in questo browser e si applica alle pagine di questo dominio che utilizzano questo sistema. Non modifica le impostazioni di altri siti o piattaforme esterne.',
+    scope: 'Per questa poesia la misurazione è attiva per impostazione predefinita. Puoi disattivarla qui sotto in qualsiasi momento. Rispettiamo i segnali di rifiuto del browser. La tua scelta viene salvata nel browser per le pagine di questo dominio che utilizzano lo stesso sistema.',
     toggle: 'Consentire la misurazione del pubblico', google: 'Informativa sulla privacy di Google',
     on: 'La misurazione del pubblico è attiva.', off: 'La misurazione del pubblico è disattivata.',
     browser: 'La misurazione è disattivata per rispettare il segnale di riservatezza del browser.',
