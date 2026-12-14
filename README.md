@@ -31,6 +31,16 @@ Servir le dossier à partir d’`index.html` en conservant les chemins des resso
 
 GitHub Pages publie la racine de la branche `main`. Le fichier `.nojekyll` permet de servir le site tel quel. Les fichiers `.br`, `_headers` et `.htaccess` sont destinés aux hébergeurs qui les prennent en charge. Le film intégral est proposé à la demande via YouTube.
 
+## Audience et confidentialité
+
+Dans le livre, ouvrir **À propos → Audience et confidentialité**. Le même réglage se trouve au bas du poème seul. Le choix de ce navigateur est partagé entre les pages du domaine équipées du module Onchainfinity.
+
+Le livre ne charge Google Analytics 4 qu’après accord. Les signaux de refus du navigateur sont respectés. On peut retirer son accord à tout moment. La personnalisation publicitaire et Google Signals sont désactivés.
+
+La mesure distingue les langues, les strophes restées visibles dans le poème seul, les écoutes des trois pistes et les clics vers le portfolio et YouTube. Un saut à la fin d’une piste ne suffit pas à valider une écoute complète. Les aperçus locaux ne transmettent aucune mesure.
+
+Les [empreintes du module](analytics/SHA256SUMS) permettent de vérifier les scripts et les styles depuis la racine du dépôt avec `shasum -a 256 -c analytics/SHA256SUMS`.
+
 ## Licence et attribution
 
 Onchainfinity met les éléments originaux de cette édition web dont il détient les droits à disposition sous [licence Creative Commons Attribution – Partage dans les mêmes conditions 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.fr). Le [texte intégral de la licence](LICENSE) accompagne le dépôt.

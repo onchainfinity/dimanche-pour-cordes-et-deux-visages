@@ -1,0 +1,12 @@
+/* La notice reste dans le document quand le livre referme un dialogue. */
+#modal:not(.info) > [data-analytics-notice],
+[data-analytics-notice]:empty {display:none}
+#modal > [data-analytics-notice] {margin:0 8% 7%}
+#silence [data-analytics-notice] {margin:2rem auto 0}
+[data-analytics-notice] {border-top:1px solid #97744a5c;padding-top:.7rem}
+[data-analytics-notice] summary {padding:.5rem 0;line-height:1.5}
+[data-analytics-notice] :is(summary:hover,a:hover) {color:#953a27}
+[data-analytics-notice] label {cursor:pointer;align-items:center}
+[data-analytics-notice] input {accent-color:#143f39}
+#silence [data-analytics-notice] p {margin-top:.8em}
+@media print { [data-analytics-notice] {display:none!important} }
