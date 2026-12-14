@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Film intégral en 4K sur la chaîne Onchainfinity. -->
+<meta name="film-url" content="https://www.youtube.com/watch?v=FwaTnt04ztY">
+<title>Le livre vivant · Intégrale · To Read Just One · Onchainfinity</title>
+<link rel="stylesheet" href="assets/lettres.css?v=75eba3712edc">
+<link rel="stylesheet" href="integrale/livre.css?v=f8ac1982adfc">
+<link rel="stylesheet" href="integrale/echos.css?v=b96c421f1e13">
+<link rel="stylesheet" href="integrale/lecture.css?v=4f3278efc1a8">
+<script>if(/^#poeme(?:-(?:fr|en|it))?$/.test(location.hash))document.documentElement.classList.add('silence')</script>
+</head>
+<body>
+<main id="livre">
+<header>
+  <button id="signature" type="button">
+    <svg viewBox="0 0 24 36" class="comma" aria-hidden="true"><path d="M4.5 35.5Q14 26.7 13 20C-2 22.4-3.2 1.2 10.7 1.2 24.7 1.2 28.5 21 5.2 36Z"/></svg>
+    <span>To Read <i>Just One</i></span>
+  </button>
+  <nav>
+    <a id="poeme-seul" href="#poeme-fr" aria-label="Le poème seul">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 6C9 4 5 4 1.7 4.9v14c3.6-.9 7.2-.7 10.3 1.1 3.1-1.8 6.7-2 10.3-1.1v-14C19 4 15 4 12 6Zm0 0v14"/>
+        <path d="M5.2 9q1.8-.2 3.6.4M5.2 12.2q1.8-.2 3.6.4M15.2 9.4q1.8-.6 3.6-.4M15.2 12.6q1.8-.6 3.6-.4"/>
+      </svg>
+      <span>Le poème</span>
+    </a>
+    <button id="carte" type="button" aria-haspopup="dialog" aria-controls="modal">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="2" y="5" width="20" height="14" rx="1.6" fill="#cfac72"/>
+        <path class="rabat-mini" d="M2.5 5.5 12 13l9.5-7.5Z" fill="#eed5a6"/>
+        <g class="billet-mini">
+          <rect x="3.6" y="5.8" width="16.8" height="11" rx=".6" fill="#fff5d7" stroke="#be995b" stroke-width=".7"/>
+          <path d="M6 9h6M6 11h4" stroke="#305653" stroke-width=".9"/>
+          <path d="M15 7.3h3.5v3.5H15z" stroke="none" fill="#b7472b"/>
+        </g>
+        <path d="M2 6 12 13.25 22 6V17.4Q22 19 20.4 19H3.6Q2 19 2 17.4Z" fill="#fbefd9"/>
+        <path d="M3 18l6.6-6.4M21 18l-6.6-6.4"/>
+        <path class="pli-mini" d="M2.5 5.5 12 13l9.5-7.5Z" fill="#fbefd9"/>
+      </svg>
+      <span>À toi</span>
+    </button>
+    <div id="langues" role="group" aria-label="Langue">
+      <button data-lang="fr" lang="fr" aria-label="Français" aria-pressed="true">FR</button>
+      <button data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      <button data-lang="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+    </div>
+    <button id="info" aria-label="À propos"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.4v.1" stroke-width="2"/></svg></button>
+  </nav>
+</header>
+<section id="texte">
+  <div class="feuillet">
+    <h1>Dimanche</h1>
+    <p class="sous">pour cordes et deux visages</p>
+    <div id="ornement" aria-hidden="true">
+      <svg viewBox="0 0 160 25"><g id="rameau"><path d="M2 15Q32 19 69 8" fill="none" stroke="currentColor"/><path d="M27 16Q24 8 11 9q6 6 16 7m2 0q8 9 16 4-7-6-16-4m19-3Q43 3 32 4q5 9 16 9m3-1Q55 5 64 5q-3 5-13 7"/></g><use href="#rameau" transform="translate(160 0) scale(-1 1)"/><path fill="var(--red)" d="M76 22Q81 17 80 13C72 14 72 3 79 3S89 14 76 22Z"/></svg>
+    </div>
+    <div id="vers"></div>
+    <div id="echos" hidden></div>
+  </div>
+</section>
+<section id="illustration">
+  <div class="cadre">
+    <div id="image">
+      <canvas id="scene" width="1600" height="900" role="img"></canvas>
+      <svg id="frontispice" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" text-anchor="middle" aria-hidden="true">
+        <text x="800" y="352" font-size="152" fill="#075154"></text>
+        <text x="800" y="437" font-size="53" font-style="italic" fill="#21484b"></text>
+      </svg>
+      <div id="colophon" aria-hidden="true">
+        <div class="carton">
+          <svg class="fleuron" viewBox="-232 -62 464 110" aria-hidden="true">
+            <defs>
+              <g id="feuilleOr">
+                <path d="M0 0C35-31 73-23 100-4C70 17 40 31 0 0Z"/>
+                <path d="M0 0C29-27 69-23 100-4C62-4 34 1 0 0Z" fill="#ffeeb4" opacity=".16"/>
+                <path d="M12 0C35-4 56-5 86-4C61-2 43 1 12 0Z" fill="#ffda8f" opacity=".72"/>
+              </g>
+              <g id="brancheOr" fill="#e6b65e">
+                <path d="M-208 16C-162 5-99 22-41 1" stroke="#e6b65e" stroke-width="2.2" fill="none"/>
+                <use href="#feuilleOr" transform="translate(-67 9) rotate(-147.25) scale(.39 .4)" fill="#d4a255"/>
+                <use href="#feuilleOr" transform="translate(-97 13) rotate(152.4) scale(.34 .35)" fill="#aa7943"/>
+                <use href="#feuilleOr" transform="translate(-124 13) rotate(-157) scale(.31 .3)"/>
+                <circle cx="-221" cy="18" r="3"/>
+              </g>
+            </defs>
+            <use href="#brancheOr"/><use href="#brancheOr" transform="scale(-1 1)"/>
+            <path id="virguleFin" fill="#d3583c" transform="translate(0 1) scale(1.81)" d="M-1 2C-10 2-10-10-2-11C7-12 9-5 7 2C5 8-1 13-8 17L-8 15C2 10 3 5-1 2Z"/>
+          </svg>
+          <p class="auteur">Onchainfinity 2027</p>
+          <p class="dedicace"></p>
+        </div>
+        <div id="suite-film" hidden>
+          <p id="invitation"></p>
+          <button id="film" type="button" aria-describedby="invitation" aria-haspopup="dialog" aria-controls="modal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20Z" fill="currentColor" stroke="none"/></svg>
+            <span></span><time datetime="PT16M45S">16 min 45</time>
+          </button>
+        </div>
+      </div>
+      <div id="voile"></div>
+    </div>
+    <div class="legende">
+      <div class="gauche">
+        <button id="mouvement"></button>
+        <button id="rejouer"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8.4 8.4 0 1 1 1 6"/></svg></button>
+      </div>
+      <button id="nom"></button>
+      <div class="droite">
+        <div id="langues-texte">
+          <button id="traduire" type="button" aria-expanded="false" aria-controls="choix-traduction" aria-label="Traductions">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h12M8 2v3M11.6 5C11 10 7 14 2.6 16M5 8.5q1.4 3.2 6.1 6.3M12 21l4.8-12h.4L22 21M13.6 17h6.8"/></svg>
+          </button>
+          <div id="choix-traduction" role="group" aria-labelledby="titre-traduction" hidden>
+            <p id="titre-traduction"></p>
+          </div>
+        </div>
+        <button id="grand"></button>
+      </div>
+    </div>
+    <div id="sous-scene"><div id="surtitres" hidden></div></div>
+  </div>
+</section>
+<footer>
+  <div class="audio">
+    <button id="jouer"><span id="bouton"></span><span id="ecoute">Vivre le Poème</span></button>
+    <div class="position">
+      <time id="actuel">0:00</time>
+      <input type="range" id="progression" min="0" max="330" step="0.01" value="0" aria-label="Position dans le poème">
+      <time id="total">5:30</time>
+    </div>
+  </div>
+  <div id="choix" role="group" aria-label="Tableaux">
+    <button id="avant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3M10 5l-7 7 7 7"/></svg><span></span></button>
+    <button id="sommaire" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>01 / 18</span></button>
+    <button id="apres"><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+  </div>
+</footer>
+</main>
+<main id="silence" aria-labelledby="titre-poeme" hidden>
+  <div class="barre-lecture">
+    <a id="retour-livre" href="#fr-1">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+      <span>Retour au livre</span>
+    </a>
+    <div class="marque-lecture" lang="en">To Read <i>Just One</i></div>
+    <div class="outils-lecture">
+      <nav id="langues-poeme" aria-label="Langue du poème">
+        <a href="#poeme-fr" hreflang="fr" lang="fr" aria-label="Français">FR</a>
+        <a href="#poeme-en" hreflang="en" lang="en" aria-label="English">EN</a>
+        <a href="#poeme-it" hreflang="it" lang="it" aria-label="Italiano">IT</a>
+      </nav>
+      <button id="imprimer-poeme" type="button" aria-label="Imprimer le poème">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3h12v5M6 18H3a1 1 0 0 1-1-1v-6a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v6a1 1 0 0 1-1 1h-3M6 14h12v7H6zM17 11h1"/></svg>
+      </button>
+    </div>
+  </div>
+  <article class="papier-lecture">
+    <div class="ruban-lecture" aria-hidden="true">
+      <svg viewBox="0 0 24 36"><path d="M4.5 35.5Q14 26.7 13 20C-2 22.4-3.2 1.2 10.7 1.2 24.7 1.2 28.5 21 5.2 36Z"/></svg>
+    </div>
+    <div class="ouverture-lecture">
+      <div class="fenetres-lecture" aria-hidden="true"></div>
+      <h1 id="titre-poeme" tabindex="-1">Dimanche</h1>
+      <p id="sous-titre-poeme">pour cordes et deux visages</p>
+      <div class="filet-lecture" aria-hidden="true"><span></span></div>
+    </div>
+    <div id="strophes"></div>
+    <div class="fin-lecture">
+      <div class="chaises-lecture" aria-hidden="true"></div>
+      <p>Onchainfinity <span>2027</span></p>
+    </div>
+  </article>
+</main>
+<audio id="prise" preload="none"></audio>
+<dialog id="modal" aria-labelledby="titre">
+  <header><h2 id="titre">To Read Just One</h2><button id="fermer" aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button></header>
+  <div id="contenu"></div>
+</dialog>
+<div role="status" id="message" class="visuellement-cache"></div>
+<script>window.Vivant = {};window.EMBEDDED={"integrale/casque/droite.webp":"integrale/casque/droite.webp?v=3a394b855147","integrale/casque/ecouteurs.webp":"integrale/casque/ecouteurs.webp?v=8eabcc3ee343","integrale/casque/gauche.webp":"integrale/casque/gauche.webp?v=1709e4395329","integrale/final/bourg.webp":"integrale/final/bourg.webp?v=a17e3ac5a0bd","integrale/final/cadre.webp":"integrale/final/cadre.webp?v=da89414c7076","integrale/final/ciel.webp":"integrale/final/ciel.webp?v=81a7b10cbc04","integrale/final/droite.webp":"integrale/final/droite.webp?v=7c077cadd607","integrale/final/eau.webp":"integrale/final/eau.webp?v=073dcacf6e4c","integrale/final/gauche.webp":"integrale/final/gauche.webp?v=934d880e739f","integrale/final/jardin.webp":"integrale/final/jardin.webp?v=9190072b153e","integrale/final/miel.webp":"integrale/final/miel.webp?v=33344968be3d","integrale/final/rideau.webp":"integrale/final/rideau.webp?v=0c12f8b5bae6","integrale/final/sapin.webp":"integrale/final/sapin.webp?v=6c80030c5fbe","integrale/final/tulipes.webp":"integrale/final/tulipes.webp?v=76e88a569123","integrale/interludes/duvet.webp":"integrale/interludes/duvet.webp?v=727aabc0c3e4","integrale/interludes/en.webp":"integrale/interludes/en.webp?v=086bcc4e6192","integrale/interludes/en0.webp":"integrale/interludes/en0.webp?v=9b942b1cd105","integrale/interludes/fr.webp":"integrale/interludes/fr.webp?v=e1cef3c91b94","integrale/interludes/it.webp":"integrale/interludes/it.webp?v=2be87326efc8","integrale/interludes/it0.webp":"integrale/interludes/it0.webp?v=551716a864fa","integrale/interludes/lune.webp":"integrale/interludes/lune.webp?v=121768db31a7","integrale/interludes/p0.webp":"integrale/interludes/p0.webp?v=b7ec5110cbce","integrale/interludes/p1.webp":"integrale/interludes/p1.webp?v=86daab9dc2de","integrale/interludes/p11.webp":"integrale/interludes/p11.webp?v=a5c36992b144","integrale/interludes/p13.webp":"integrale/interludes/p13.webp?v=60eaa6d5f72f","integrale/interludes/p23.webp":"integrale/interludes/p23.webp?v=a3b0bed840f3","integrale/interludes/p24.webp":"integrale/interludes/p24.webp?v=f6c0d51de7c8","integrale/interludes/p32.webp":"integrale/interludes/p32.webp?v=5472ef953de0","integrale/interludes/p44.webp":"integrale/interludes/p44.webp?v=52919002acdb","integrale/interludes/p45.webp":"integrale/interludes/p45.webp?v=9591197d7050","integrale/interludes/p5.webp":"integrale/interludes/p5.webp?v=484feda16772","integrale/interludes/p50.webp":"integrale/interludes/p50.webp?v=e3074b6f2b86","integrale/interludes/p54.webp":"integrale/interludes/p54.webp?v=61fb5cf0efc1","integrale/interludes/p55.webp":"integrale/interludes/p55.webp?v=6c187056cb36","integrale/interludes/p62.webp":"integrale/interludes/p62.webp?v=0aacd3311301","integrale/interludes/p63.webp":"integrale/interludes/p63.webp?v=6284a910b341","integrale/interludes/p70.webp":"integrale/interludes/p70.webp?v=1c45a21e4549","integrale/interludes/p72.webp":"integrale/interludes/p72.webp?v=d9386f83f359","integrale/interludes/p84.webp":"integrale/interludes/p84.webp?v=dad2b69cdf7c","integrale/interludes/p91.webp":"integrale/interludes/p91.webp?v=8aad09eb4c2a","integrale/interludes/vinyle0.webp":"integrale/interludes/vinyle0.webp?v=a6781d660afd","integrale/interludes/vinyle1.webp":"integrale/interludes/vinyle1.webp?v=e0014164fcf6","integrale/ouverture/fleur.webp":"integrale/ouverture/fleur.webp?v=f2a980576bcc","integrale/ouverture/profilNu.webp":"integrale/ouverture/profilNu.webp?v=b7b6627ef5d7","integrale/ouverture/rameau.webp":"integrale/ouverture/rameau.webp?v=c80ad6ae378e","integrale/regard/casque.webp":"integrale/regard/casque.webp?v=bbd5c8f5be60","integrale/regard/col.webp":"integrale/regard/col.webp?v=643b96f11db3","integrale/regard/fenetre.webp":"integrale/regard/fenetre.webp?v=6dd5c1cb9fe3","integrale/regard/fils.webp":"integrale/regard/fils.webp?v=e28d2760b879","integrale/regard/lierre.webp":"integrale/regard/lierre.webp?v=53d47dfbcf20","integrale/regard/pere.webp":"integrale/regard/pere.webp?v=937c4785823f","integrale/regard/revers.webp":"integrale/regard/revers.webp?v=e27ed8809ef6","integrale/regard/table.webp":"integrale/regard/table.webp?v=c88b9f73d3c3","integrale/regard/tasse.webp":"integrale/regard/tasse.webp?v=eff3067ac8b4","integrale/regard/toits.webp":"integrale/regard/toits.webp?v=74ad77d57334","integrale/sillons/etiquette.webp":"integrale/sillons/etiquette.webp?v=1b285f3d44b2","integrale/sillons/pochette.webp":"integrale/sillons/pochette.webp?v=b495b5047f17","integrale/sillons/rayons.webp":"integrale/sillons/rayons.webp?v=5f9c288c0ddb","integrale/ville/abatjour.webp":"integrale/ville/abatjour.webp?v=6411d3725928","integrale/ville/bras.webp":"integrale/ville/bras.webp?v=7c2f4b82c51a","integrale/ville/broderie.webp":"integrale/ville/broderie.webp?v=4a285adcb955","integrale/ville/cite.webp":"integrale/ville/cite.webp?v=a8240b654257","integrale/ville/collines.webp":"integrale/ville/collines.webp?v=a2bef024fb72","integrale/ville/cour0.webp":"integrale/ville/cour0.webp?v=ca916b292b34","integrale/ville/cour1.webp":"integrale/ville/cour1.webp?v=2379b4203a93","integrale/ville/cour2.webp":"integrale/ville/cour2.webp?v=af5e2376d8a0","integrale/ville/echarpe.webp":"integrale/ville/echarpe.webp?v=ae5de2afc330","integrale/ville/feuille0.webp":"integrale/ville/feuille0.webp?v=35ea9c0f037a","integrale/ville/feuille1.webp":"integrale/ville/feuille1.webp?v=6a103e3c7d94","integrale/ville/feuille2.webp":"integrale/ville/feuille2.webp?v=c1ee224804d2","integrale/ville/frise.webp":"integrale/ville/frise.webp?v=7a49a43f1222","integrale/ville/garcon.webp":"integrale/ville/garcon.webp?v=2875b66fcae1","integrale/ville/hautPupitre.webp":"integrale/ville/hautPupitre.webp?v=57a1273cf8dc","integrale/ville/marches.webp":"integrale/ville/marches.webp?v=d52e58d004f9","integrale/ville/palier.webp":"integrale/ville/palier.webp?v=b1ce098588e6","integrale/ville/perspective.webp":"integrale/ville/perspective.webp?v=501609911750","integrale/ville/poignee.webp":"integrale/ville/poignee.webp?v=f1fd4853971b","integrale/ville/pupitre.webp":"integrale/ville/pupitre.webp?v=e05d9352cc62","integrale/ville/recto.webp":"integrale/ville/recto.webp?v=48e30debda01","integrale/ville/rideau.webp":"integrale/ville/rideau.webp?v=06c7066e1130","integrale/ville/saluten.webp":"integrale/ville/saluten.webp?v=786f073a0e93","integrale/ville/salutfr.webp":"integrale/ville/salutfr.webp?v=b93f46d1d8bd","integrale/ville/salutit.webp":"integrale/ville/salutit.webp?v=1e9cac0432b7","integrale/ville/scene.webp":"integrale/ville/scene.webp?v=b467fb05e9ba","integrale/ville/stylo.webp":"integrale/ville/stylo.webp?v=d1199a3ba57d","integrale/ville/symbole0.webp":"integrale/ville/symbole0.webp?v=b54654ac311d","integrale/ville/symbole1.webp":"integrale/ville/symbole1.webp?v=7c6429c78d9f","integrale/ville/symbole2.webp":"integrale/ville/symbole2.webp?v=a7dca8325a53","integrale/ville/tenue0.webp":"integrale/ville/tenue0.webp?v=9285c2f0f31c","integrale/ville/tenue1.webp":"integrale/ville/tenue1.webp?v=ddc6855a353d","integrale/ville/tenue2.webp":"integrale/ville/tenue2.webp?v=1331311a3ebe","integrale/ville/vase0.webp":"integrale/ville/vase0.webp?v=ac00b29c9a7d","integrale/ville/vase1.webp":"integrale/ville/vase1.webp?v=2cb7ba8ec8f0","integrale/ville/verso.webp":"integrale/ville/verso.webp?v=24e0dcfeb050","integrale/ville/vestibule.webp":"integrale/ville/vestibule.webp?v=306452d407b9","integrale/ville/vitre.webp":"integrale/ville/vitre.webp?v=64a707e0c928","vivant/chaises/acajou.webp":"vivant/chaises/acajou.webp?v=cf374319b874","vivant/chaises/piece.webp":"vivant/chaises/piece.webp?v=c2fbe2c45965","vivant/chaises/sapin.webp":"vivant/chaises/sapin.webp?v=19788fa79cdc","vivant/cuisine/assiette.webp":"vivant/cuisine/assiette.webp?v=9e2abbae3a77","vivant/cuisine/eponge.webp":"vivant/cuisine/eponge.webp?v=8f0e1bae3456","vivant/cuisine/evier.webp":"vivant/cuisine/evier.webp?v=5111aa6f7c56","vivant/cuisine/fenetre.webp":"vivant/cuisine/fenetre.webp?v=0042090a18b4","vivant/cuisine/feuilles.webp":"vivant/cuisine/feuilles.webp?v=e239698c66c1","vivant/cuisine/manche.webp":"vivant/cuisine/manche.webp?v=d790e67bb6ac","vivant/cuisine/mur.webp":"vivant/cuisine/mur.webp?v=fd5759f0db32","vivant/cuisine/pouce.webp":"vivant/cuisine/pouce.webp?v=683786bc2a8b","vivant/cuisine/profil.webp":"vivant/cuisine/profil.webp?v=fea0f1327eeb","vivant/cuisine/revers.webp":"vivant/cuisine/revers.webp?v=cb4494d6b853","vivant/cuisine/robinet.webp":"vivant/cuisine/robinet.webp?v=a4dae14b2872","vivant/cuisine/toits.webp":"vivant/cuisine/toits.webp?v=77b21b63af38","vivant/cuisine/tulipes.webp":"vivant/cuisine/tulipes.webp?v=39b722697df0","vivant/oiseaux/avant.webp":"vivant/oiseaux/avant.webp?v=de83bc64d2a6","vivant/oiseaux/blouse.webp":"vivant/oiseaux/blouse.webp?v=2e48e56234f1","vivant/oiseaux/ciel.webp":"vivant/oiseaux/ciel.webp?v=194d0e178d1c","vivant/oiseaux/corail.webp":"vivant/oiseaux/corail.webp?v=c92fcf57403e","vivant/oiseaux/jade.webp":"vivant/oiseaux/jade.webp?v=23a96782946d","vivant/oiseaux/jardin.webp":"vivant/oiseaux/jardin.webp?v=10ecf35d9b23","vivant/oiseaux/rideau.webp":"vivant/oiseaux/rideau.webp?v=0a99d409f2d3","vivant/oiseaux/rive.webp":"vivant/oiseaux/rive.webp?v=8ca594987953","vivant/oiseaux/soleil.webp":"vivant/oiseaux/soleil.webp?v=ecc4d71ef948","vivant/oiseaux/tricot.webp":"vivant/oiseaux/tricot.webp?v=dc19210aa71d","assets/fr.m4a":"assets/fr.m4a?v=569c0f597cd6","assets/en.m4a":"assets/en.m4a?v=c1f5bc1e5c28","assets/it.m4a":"assets/it.m4a?v=8304dc2561ca","assets/p126.webp":"assets/p126.webp?v=eea7bc7e0902","Carte - To Read Just One.html":"Carte - To Read Just One.html?v=dac6ecad64f6","integrale/projection.js":"integrale/projection.js?v=bab73c00205a","integrale/traductions.js":"integrale/traductions.js?v=00dd7c3edc36"}; window.ressource = path => window.EMBEDDED?.[path] || path;</script>
+<script src="assets/poemes.js?v=1359fc0ccc39"></script>
+<script src="integrale/lecture.js?v=160dc921959f"></script>
+<script src="assets/voix.js?v=2090aeda7006"></script>
+<script src="integrale/correspondances.js?v=062936422b8d"></script>
+<script src="integrale/echos.js?v=9086705a2104"></script>
+<script src="integrale/tempo.js?v=f934e91a6282"></script>
+<script src="integrale/paysage.js?v=bfc53c1b3ce1"></script>
+<script src="integrale/cuisine.js?v=f52a438a80f1"></script>
+<script src="integrale/oiseaux.js?v=dc731cfd2988"></script>
+<script src="integrale/chaises.js?v=3a5817229b27"></script>
+<script src="integrale/interludes.js?v=1da1f8b3e463"></script>
+<script src="integrale/ville.js?v=8b34128fca63"></script>
+<script src="integrale/regard.js?v=69b6ec532ae5"></script>
+<script src="integrale/sillons.js?v=ab928f7199c4"></script>
+<script src="integrale/final.js?v=8b01a77f50a1"></script>
+<script src="integrale/raccords.js?v=ab655330209c"></script>
+<script src="integrale/cinema.js?v=383b3b98e33f"></script>
+<script src="integrale/livre.js?v=5d0e688a1201"></script>
+</body>
+</html>

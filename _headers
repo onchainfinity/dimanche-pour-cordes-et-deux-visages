@@ -1,0 +1,10 @@
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/assets/*
+  Cache-Control: public, max-age=2592000
+/integrale/*
+  Cache-Control: public, max-age=2592000
+/vivant/*
+  Cache-Control: public, max-age=2592000

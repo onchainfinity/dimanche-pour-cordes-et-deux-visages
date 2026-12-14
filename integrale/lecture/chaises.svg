@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 128">
+  <defs>
+    <!-- La pente du dossier rejoint le bord arrière du cannage. -->
+    <g id="bois" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M31.8 3.8 36 3l.5 77.9-4.2.3ZM64.7 41.8l4.7-.8 2.2 42-4.2.4Z"/>
+      <path d="M34 62.4 68 65l.3 3.1-34.6-2.5L4 78.5 3.8 75ZM46 77l22-12.9.2 3.8-22 13Z"/>
+      <path d="M31.8 37.9 36.1 36l.4 44.9-4.2.3ZM64.7 41.8l4.7-.8 2.2 42-4.2.4ZM34 62.4 68 65l.3 3.1-34.6-2.5L4 78.5 3.8 75ZM46 77l22-12.9.2 3.8-22 13Z" fill="#102f31" opacity=".36"/>
+      <path d="M35 41.8l.4 18.9m30.8-10.2.6 11.8M49 76.1l14.8-8.6" fill="none" stroke="#f7dc9c" stroke-width=".65"/>
+      <path d="M.9 10.5l4.9-1L6.3 98H1.7ZM9 12l2.5-1 .5 36-2.5 1Zm6.1-2.5 2.6-.8.5 35.8-2.5 1.1Zm6.1-1.8 2.4-1 .6 35.2-2.6 1Zm6.1-1.9 2.5-.7.5 34.6-2.5 1ZM4 45l30.1-13.3.2 5.5L4 51Z"/>
+      <path d="M2 16.8l.4 29.4M2.6 64l.2 31M9.7 16.9l.4 24.3m5.9-26.8.4 21.4m5.6-23.2.4 24.1M28 10.6l.4 21.8m4.5-22.1.2 20M5.3 45.5l28-12.4" fill="none" stroke="#ffdf96" stroke-width=".67"/>
+      <path d="m4.6 18 .5-.2.5 79.5h-.8ZM3 49.7l31.5-14 .2 2L3.2 51.5Z" fill="#0f3931" opacity=".48"/>
+      <path d="M0 8.7C9.5 6.9 12.9 2.8 21 1.9 26.3 1.2 32.2 1.8 37.3 0l.3 7.7C25 9.1 9.8 14.6.2 18Z"/>
+      <path d="M.4 17.5Q21 9 37.5 7.1" stroke="#152e2c" fill="none" stroke-width="1" opacity=".58"/>
+      <path d="M1 9.4C8.2 8.2 14.3 3.3 21.9 2.9q9.7-.4 14.2-1.6" fill="none" stroke="#ffda91" stroke-width=".8"/>
+      <path d="M16.5 8.7q-4.6-2-8.8 2.6 5.4.7 8.8-2.6Zm4.2-1.3q3.5-4.6 9-2.8-4.6 3.7-9 2.8Z" fill="#f7ce7d"/>
+      <g fill="#ffe8b2">
+        <circle cx="18.6" cy="8" r="1.25"/><circle cx="3.3" cy="12.3" r=".7"/><circle cx="34.3" cy="4.2" r=".7"/>
+      </g>
+      <path d="m41.5 54.2 5.2.6.4 8.4q2.7 2.4.2 6.9L50.5 100h-4.9l-2.3-29.9q-3-2.5-1-6.9Z"/>
+      <path d="m45 61.6 2.1.5v1.1q2.7 2.4.2 6.9L50.5 100h-1.6l-3.2-30q2.5-3.9-.7-8.4" fill="#102f31" opacity=".45"/>
+      <path d="m3 74.7 44 3.2.4 3.6-44.5-3.4Z"/>
+      <path d="m3.3 75.4 42 3.1M43 65l2.3.2m-1.1 6.2.4 4.9m.5 6.4 1.2 15.5" fill="none" stroke="#ffe3a4" stroke-width=".83"/>
+      <path d="m1.6 51 44.5 4L71 41v6.1L46.6 62 1.7 57.8Z"/>
+      <path d="m46.1 55 24.9-14v6.1L46.6 62Z" fill="#122f31" opacity=".37"/>
+      <path d="M1.6 51 34 36.9 71 41 46.1 55Z" fill="#f0ca7f" stroke="#ffedbc" stroke-width=".7"/>
+      <path d="M7.2 50.3 34.8 38.6l31.4 3.1-21.6 11.7Z" fill="#c79040" stroke="#975529" stroke-width=".7"/>
+      <path d="m13 50.4 23.3-11.2M18.3 51l22.5-11.3M24 51.6l21.4-11.5M29.8 52l20.5-11.3M35 52.1l19.8-10.9M40 52.6l19.3-11M24 43.7l2 7m2-9.1 2.2 9.4m1.3-10.8 2.7 11.4m1.9-12.3 2.5 12.6m1.7-12.4 2.4 13m1.8-12.5 2.1 11.4m2.1-11 1.8 8.8m2.1-8.2 1.5 6.2m2.6-5.9.9 4.3m3.2-4.1.4 2" fill="none" stroke="#fff0c6" stroke-width=".82"/>
+      <path d="m8.2 54.5 30.3 2.6M11.1 56.6l22.7 1.9m16.7-.6 15.6-9.3" fill="none" stroke="#112a2a" opacity=".55" stroke-width=".55"/>
+      <path d="m4 53.8.1.1m39.6 3.7.1.1" stroke="#ffdf9e" stroke-width="1.4"/>
+    </g>
+  </defs>
+  <!-- La découpe oblique de la croisée sur les carreaux. -->
+  <g fill="#e7af53">
+    <path opacity=".22" d="m115 83 68-4-54 21-72 4ZM194 78l66-4-50 20-69 5Z"/>
+    <path opacity=".26" d="m50 107 72-4-47 17-63 2ZM134 102l70-5-50 20-65 2Z"/>
+  </g>
+  <g fill="none" stroke="#285347" stroke-linecap="round" stroke-width=".75">
+    <path opacity=".58" d="m20 104 245-14M65 87l168-9m-144 3-51 34m113-34-1.6 41M209 74l39 37"/>
+    <path opacity=".38" d="m67 119 214-12M8 105l7-.5m237 9 4 3m16-27.3 14-.8"/>
+  </g>
+  <g fill="#153f37">
+    <path opacity=".13" d="M145 94 108 92 41 113l42 3ZM224 102l-66 13-34-6 33-20 34-3Z"/>
+    <path opacity=".27" d="m77 108 43 2-40 8-37-2Zm146-7-44 2-33 9 43-1Z"/>
+    <path d="M61 110q15-4 22-1l-10 1Zm42 2q16-4 26-1l-10 1Zm94-8q26-6 34-2Zm-34 2q14-5 23-2ZM97 93l11-2 6 1Zm36 2 9-2 6 1Zm17-6 7-2 9 1Zm32-2q9-4 18-1Z" opacity=".71"/>
+  </g>
+  <use xlink:href="#bois" transform="translate(226 6) scale(-.98 .98)" fill="#194c45"/>
+  <use xlink:href="#bois" transform="translate(73 11)" fill="#b24a2c"/>
+</svg>

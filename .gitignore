@@ -1,0 +1,20 @@
+# Fichiers locaux et réglages privés
+.DS_Store
+._*
+__MACOSX/
+.env
+.env.*
+*.pem
+*.key
+.idea/
+.vscode/
+*.log
+__pycache__/
+node_modules/
+
+# Les films et les archives restent hors du site.
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[mM]4[vV]
+*.[wW][aA][vV]
+*.[zZ][iI][pP]

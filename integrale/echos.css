@@ -1,0 +1,119 @@
+/* Le choix des traductions, à côté de la commande d'agrandissement. */
+#langues-texte{position:relative}
+#traduire{position:relative}
+#traduire svg{width:1.47em;stroke-width:1.65}
+body:is([data-traductions="1"],[data-traductions="2"]) #traduire,
+#traduire[aria-expanded=true]{color:var(--red)}
+body:is([data-traductions="1"],[data-traductions="2"]) #traduire:after{
+  content:"";position:absolute;bottom:2px;width:15px;height:1.5px;background:currentColor
+}
+#choix-traduction{
+  position:absolute;z-index:6;bottom:calc(100% + 9px);right:-7px;
+  width:min(230px,75vw);max-height:75svh;overflow:auto;overscroll-behavior:contain;
+  background:linear-gradient(105deg,#faf1df,#fffaef);color:#183f37;
+  border:1px solid #b68a4a77;box-shadow:0 10px 32px #102e2633;
+  padding:8px 15px 9px;border-radius:4px
+}
+#titre-traduction{
+  font:italic 600 21px/1.15 var(--serif);letter-spacing:-.02em;
+  border-bottom:1px solid var(--line);padding:4px 6px 10px;margin-bottom:4px
+}
+#choix-traduction button{
+  font:500 14px/1.24 var(--sans);width:100%;min-height:39px;justify-content:space-between;
+  padding:6px 7px;color:var(--ink);gap:4px;text-align:left;outline-offset:-1px
+}
+#choix-traduction button:is(:hover,:focus-visible){background:#ab643611;border-radius:2px;color:#96412b}
+#choix-traduction button[aria-pressed=true]{color:#a23c25}
+#choix-traduction button[aria-pressed=true]:after{
+  content:"";width:10px;height:5px;transform:rotate(-45deg);border:solid currentColor;
+  border-width:0 0 1.5px 1.5px;margin:0 3px 3px 0
+}
+.grand #choix-traduction,#choix-traduction.bas{bottom:auto;top:calc(100% + 6px)}
+.grand:is([data-traductions="1"],[data-traductions="2"]) #traduire,.grand #traduire[aria-expanded=true]{color:#ffd392}
+@media(prefers-reduced-motion:no-preference){
+  #choix-traduction:not([hidden]){animation:menu-echo .15s ease-out}
+  @keyframes menu-echo{from{opacity:0;transform:translateY(3px)}}
+}
+/* Dans le livre, une fine ligne d'encre prolonge la strophe. */
+body:is([data-traductions="1"],[data-traductions="2"]) #vers{min-height:0}
+#echos{
+  font:italic 500 clamp(16px,min(1.52vw,2.64svh),37px)/1.24 var(--serif);
+  color:#486155;display:grid;gap:.52em;position:relative;opacity:0;visibility:hidden;
+  transition:opacity .19s ease,visibility 0s .19s
+}
+#echos.lisible{opacity:1;visibility:visible;transition:opacity .18s ease}
+.feuillet #echos{border-top:1px solid var(--line);margin-top:1.22em;padding-top:.88em}
+.echo{display:grid;grid-template-columns:2em 1fr;align-items:baseline;min-width:0}
+.echo .indicatif{font:500 max(10px,.54em)/1 var(--sans);letter-spacing:.1em;color:#985334}
+.echo .traduction,.echo .mesure{grid-area:1/2;text-wrap:pretty}
+.echo .mesure{visibility:hidden;pointer-events:none;user-select:none}
+.echo .mesure:before{content:attr(data-vers)}
+@media(max-width:875px),(max-aspect-ratio:9/10){
+  .feuillet #echos{font-size:clamp(16px,4.3vw,23px);gap:.4em;margin-top:.86em;padding-top:.68em}
+  #langues-texte{line-height:1}
+}
+@media(max-width:440px){
+  #livre .legende #nom{left:50%}
+  #livre .legende #nom:after,#livre .legende #nom:before{display:none}
+  body:is([data-traductions="1"],[data-traductions="2"]) .feuillet h1{font-size:clamp(35px,5.1svh,46px)}
+  body:is([data-traductions="1"],[data-traductions="2"]) .sous{font-size:18px;margin-bottom:.55em}
+  .feuillet #echos{font-size:clamp(15px,4.36vw,18px)}
+}
+@media(max-width:370px){
+  #livre .legende button:not(#nom,[data-traduction]){min-width:31px;width:31px}
+}
+@media(max-height:560px) and (orientation:landscape){
+  .feuillet #echos{font-size:clamp(14px,2vw,17px);gap:.29em;margin-top:.56em;padding-top:.43em}
+  body:not(.grand) #langues-texte #choix-traduction button{width:100%;min-height:32px}
+  #choix-traduction{padding:5px 10px}
+  #titre-traduction{padding:3px 6px 6px;font-size:19px}
+}
+/* En vue agrandie, conserver une bande de hauteur stable pendant les silences. */
+#sous-scene{display:contents}
+body[data-traductions="1"]{--place-echo:2.85em}
+body[data-traductions="2"]{--place-echo:5.45em}
+.grand #echos{
+  color:#f0d9b3;font-size:clamp(17px,min(1.8vw,2.85svh),35px);
+  width:min(96vw,46em);align-self:center;align-content:start;
+  height:var(--place-echo);gap:.28em;text-align:center
+}
+.grand #echos .indicatif{color:#edb977;margin-right:1em}
+.grand #echos .echo{display:block;max-width:100%;text-wrap:balance;padding:0 .6em}
+.grand #echos .traduction{text-wrap:balance}
+.grand #echos .mesure{display:none}
+.grand:is([data-traductions="1"],[data-traductions="2"]) #surtitres{
+  align-self:center;width:min(96vw,39em);height:2.76em;font-size:clamp(20px,min(2.1vw,3.5svh),44px)
+}
+@media(min-height:541px){
+  .grand:is([data-traductions="1"],[data-traductions="2"]) .cadre{
+    font-size:clamp(17px,min(1.8vw,2.85svh),35px);
+    width:min(100%,calc((100svh - var(--bar) - 55px - 3.45em - var(--place-echo))*1.77778));
+    max-width:100%
+  }
+}
+@media(max-width:875px),(max-aspect-ratio:9/10){
+  .grand:is([data-traductions="1"],[data-traductions="2"]) .cadre{
+    width:100%;max-width:min(100%,max(32svh,calc((100svh - 185px - 4.3em - var(--place-echo))*1.77778)))
+  }
+  .grand:is([data-traductions="1"],[data-traductions="2"]) #surtitres{height:3.65em}
+  .grand #echos{font-size:clamp(16px,4.45vw,23px)}
+}
+@media(max-width:369px){
+  .grand[data-traductions="1"]{--place-echo:3.9em}
+  .grand[data-traductions="2"]{--place-echo:7.8em}
+}
+@media(max-height:540px) and (orientation:landscape){
+  .grand:is([data-traductions="1"],[data-traductions="2"]) .cadre{
+    width:min(100vw,177.7778svh);max-width:none
+  }
+  .grand:is([data-traductions="1"],[data-traductions="2"]) #sous-scene{
+    display:block;position:absolute;bottom:47px;z-index:3;left:0;width:100%
+  }
+  .grand #echos{width:100%;font-size:clamp(14px,3.9svh,19px);
+    background:#061b1ee6;height:auto;gap:.14em;padding:3px 2vw 5px;transition:none}
+  .grand:is([data-traductions="1"],[data-traductions="2"]) #surtitres{
+    position:static;height:auto;width:100%;padding:12px 1em 1px;
+    font-size:clamp(16px,4.5svh,22px);background:linear-gradient(transparent,#061b1ee6)
+  }
+  .grand #surtitres:empty{visibility:hidden}
+}

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="160" viewBox="0 0 720 160" fill="none" stroke="#194c45" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="plume" width="4" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 6 4 0" stroke-width=".85"/>
+    </pattern>
+    <pattern id="ocre" width="4" height="5" patternUnits="userSpaceOnUse">
+      <path stroke="#b24a2c" stroke-width=".8" d="M0 0 4 5"/>
+    </pattern>
+    <g id="volet">
+      <path fill="#194c45" d="M0 1 18 0V67L0 68Z"/>
+      <path stroke="#f2dfb6" stroke-width=".9" d="M2 4H15V64H2ZM4 8H13M4 11H13M4 14H13M4 17H13M4 20H13M4 23H13M4 26H13M4 29H13M4 32H13M4 37H13M4 40H13M4 43H13M4 46H13M4 49H13M4 52H13M4 55H13M4 58H13M4 61H13"/>
+      <path d="M14 6H20M14 62H20" stroke-width="2.3"/>
+    </g>
+    <g id="facade">
+      <path fill="#dca350" fill-opacity=".19" stroke="none" d="M-3 8H114V110L96 114 24 116 0 108Z"/>
+      <path d="M-7 1 118 1 125 9 116 10H-15Z" stroke-width="1.9"/>
+      <path d="M-9 5H121M-4 1-8 5M4 1 1 5M14 2 11 5M23 1 21 5M33 1 32 5M43 1 42 5M53 1 52 5M63 1V5M73 1 74 5M83 1 84 5M93 1 95 5M103 1 106 5M113 1 116 5M-2 5-6 10M8 5 5 10M18 5 15 10M27 5 25 10M37 5 35 10M47 5 46 10M57 5V10M67 5 68 10M77 5 79 10M87 5 90 10M97 5 101 10M107 5 111 10M116 5 121 10" stroke-width=".9"/>
+      <path d="M-12 11H120L114 15H-3M111 15V113M114 15V99M0 15V80M3 30V67" />
+      <path d="M-5 12H118L111 21H5Z" fill="url(#plume)" stroke="none"/>
+      <path d="M7 17H11L10 22H7ZM24 17H28L27 22H24ZM41 17H45L44 22H41ZM58 17H62L61 22H58ZM75 17H79L78 22H75ZM92 17H96L95 22H92ZM107 17H110L109 22H107Z" fill="#194c45"/>
+      <path stroke-width=".8" opacity=".65" d="M1 24H16M2 27H10M105 24H111M104 26H108M107 42H111M105 46H109M4 54H10M4 57H9M103 67H111M102 71H107M107 73H111M103 76H111M7 107H23M102 96H110M105 98H109M102 101H110M105 104H108M49 113H88M49 116H76"/>
+      <path d="M31 28V93H81V28M28 24H84L82 28H30Z" stroke-width="1.7"/>
+      <path d="M34 92V31H78V92" fill="#f2ca73" fill-opacity=".52" stroke-width="2.2"/>
+      <path d="M36 80V32H76L67 36H40Z" fill="url(#ocre)" stroke="none"/>
+      <path d="M56 32V90M35 52H77M35 71H77" stroke-width="2.4"/>
+      <path d="M58 34V50H75M58 54V69H75M37 69V54M37 50V34" stroke-width=".7"/>
+      <use xlink:href="#volet" transform="translate(10 26)"/>
+      <use xlink:href="#volet" transform="translate(102 26) scale(-1 1)"/>
+      <path d="M28 93H84L82 96H30ZM33 97H79L74 101H40Z" fill="url(#plume)"/>
+      <circle cx="114" cy="30" r="2.4" fill="#194c45"/>
+    </g>
+    <g id="fer">
+      <path d="M0 0V18M10 0V18M5 0C6 6 8 6 8 10S2 14 2 10 4 6 5 0M5 13V18" stroke-width="1.15"/>
+    </g>
+    <g id="balcon">
+      <path d="M17 84H95M18 86H95M17 103H95L92 106H20Z" fill="#194c45" stroke-width="2"/>
+      <use xlink:href="#fer" x="21" y="85"/><use xlink:href="#fer" x="31" y="85"/>
+      <use xlink:href="#fer" x="41" y="85"/><use xlink:href="#fer" x="51" y="85"/>
+      <use xlink:href="#fer" x="61" y="85"/><use xlink:href="#fer" x="71" y="85"/>
+      <use xlink:href="#fer" x="81" y="85"/>
+      <path d="M26 108H86M30 109Q35 110 38 115L39 109M73 109Q77 111 78 115L82 109" stroke-width="1.6"/>
+    </g>
+    <g id="feuille">
+      <path d="M0 0Q-13-5-23-26C-7-22 0-14 0 0Z" fill="#194c45" stroke-width=".9"/>
+      <path d="M-2-3-18-21" stroke="#f4e7c8" stroke-width=".85"/>
+    </g>
+    <g id="rameau">
+      <path d="M1 0Q50-4 83 27M26 5Q46 9 63 16M46 21 65 17M86 28Q121 29 143 35M97 28 117 10" stroke-width="1.8"/>
+      <use xlink:href="#feuille" transform="translate(31 4) rotate(-40) scale(.72)"/>
+      <use xlink:href="#feuille" transform="translate(44 8) rotate(5) scale(.8)"/>
+      <use xlink:href="#feuille" transform="translate(54 12) rotate(-82) scale(.85)"/>
+      <use xlink:href="#feuille" transform="translate(67 17) rotate(14)"/>
+      <use xlink:href="#feuille" transform="translate(77 24) rotate(-61) scale(.92)"/>
+      <use xlink:href="#feuille" transform="translate(88 29) rotate(25) scale(.92)"/>
+      <use xlink:href="#feuille" transform="translate(101 28) rotate(67) scale(.78)"/>
+      <use xlink:href="#feuille" transform="translate(96 28) rotate(-75) scale(.75)"/>
+      <use xlink:href="#feuille" transform="translate(118 30) rotate(88) scale(.7)"/>
+      <path stroke="#b24a2c" fill="#b24a2c" d="M50 2a2.4 2.4 0 1 1 .1 0ZM43-6a2 2 0 1 1 .1 0ZM120 11a2.3 2.3 0 1 1 .1 0Z"/>
+    </g>
+    <path id="tulipe" d="M0 0C-6-1-8-5-7-13L-3-10 0-16 3-10 7-14C8-7 6-1 0 0Z" fill="#b24a2c" stroke="#90351e" stroke-width=".85"/>
+    <path id="hirondelle" fill="#194c45" stroke="none" d="M-39 10Q-25 6-15-1Q-22-6-24-12L-29-23Q-15-11-8-11L2-6Q8-10 14-7L22-7 15-4Q12 1 5 2C-1 5-3 12-12 15L-22 20Q-15 13-13 6Q-16 6-19 5L-36 19-25 6Q-32 10-39 10Z"/>
+  </defs>
+  <g stroke="#c79040">
+    <g transform="translate(36 13) scale(.9)">
+    <path d="M334.5 119A32 32 0 1 1 385.5 119Z" fill="#e6ae51" fill-opacity=".64"/>
+    <path d="M326 104A35 35 0 0 1 387 78M391 84Q395 93 395 99M324 95 328 94M327 88 331 87M329 82 334 82M336 77 343 77M357 71 371 71M345 74H359M384 85H384M385 88H390M380 91H391M381 94H391M330 96H344" stroke-width=".85"/>
+    </g>
+    <path d="M250 85H302M283 89H314M257 82H265M405 77H458M424 73H442M433 80H475M391 85H409" opacity=".7" stroke-width=".9"/>
+  </g>
+  <!-- Deux rives, les façades du bourg et leurs reflets. -->
+  <g opacity=".75">
+    <path d="M199 84Q220 63 246 78T304 98M200 94 228 81 238 86 249 82 289 102M409 104Q434 91 454 94T489 83Q506 69 521 82M451 95Q481 92 503 81L521 89"/>
+    <path d="M210 91 231 82 248 88 276 105 208 114ZM456 105 498 87 515 84 527 99 518 117Z" fill="url(#plume)" stroke="none"/>
+  </g>
+  <path d="M205 119 236 110 247 111V101L261 95 282 104 300 104 310 96 320 103 347 103 357 111 366 105 381 107 401 99 420 107 443 102 466 112 484 97 512 105 519 119" stroke-width="1"/>
+  <path d="M192 123H526M208 126H287M228 129H270M248 132H298M264 137H285M285 134H304M400 128H469M474 124H518M458 132H501M435 136H469M412 140H453M479 135H488M392 135H421M309 129H324M299 143H335M315 138H323M284 139H294M251 142H272M391 145H411" stroke-width="1.1" opacity=".65"/>
+  <path d="M333 126H389M318 131H363M356 134H397M335 138H367M344 142H380M353 146H363M326 147H336" stroke="#c79040" stroke-width="1.9"/>
+  <g fill="#194c45">
+    <path d="M201 122 217 113 231 99 241 107 253 98 261 107 271 104 284 111 303 106 315 113V122Z" fill="url(#plume)"/>
+    <path d="M397 122 416 111 431 112 444 101 457 110 470 104 490 109 501 103 516 115 526 120Z" fill="url(#plume)"/>
+    <path d="M289 122 291 109 295 107 294 98 300 91 304 99V109L309 110 310 122ZM455 122V100L462 90 467 100V122Z"/>
+    <path d="M294 98Q294 94 299 89L301 87Q307 95 304 98ZM300 88V82M462 90V85"/>
+    <path d="M316 122V107H336V122M339 122V111H357V122M359 122V106H375V122M378 122V112H408V122M413 122V104H428V122" fill="none" stroke-width="1"/>
+    <path d="M315 106 323 98H331L338 106ZM338 111 347 104 358 111ZM357 106 367 98 377 106ZM377 112 384 105H400L411 112ZM410 104 420 94 431 104Z"/>
+    <path d="M320 111V115M326 111V115M332 111V115M343 115V118M350 115V118M363 111V115M370 111V115M384 116V119M390 116V119M397 116V119M403 116V119M417 109V114M424 109V114" stroke-width="2.7"/>
+    <path d="M299 101V105M462 102V106M462 112V116" stroke="#efc377" stroke-width="2"/>
+    <path d="M231 114V122M247 112V122M256 111V119M276 114V119M438 110V121M450 114V120M481 112V120M499 110V116" stroke-width="2.4"/>
+  </g>
+  <g transform="translate(85 9) skewY(6)">
+    <use xlink:href="#facade"/>
+    <path d="M47 83Q42 70 39 66M52 82 52 57M57 78 66 66" stroke-width="1.65"/>
+    <path d="M51 82Q42 69 33 71L43 83H64L72 69Q62 71 55 81L47 63Z" fill="#194c45"/>
+    <use xlink:href="#tulipe" transform="translate(40 67) rotate(-22) scale(.73)"/>
+    <use xlink:href="#tulipe" transform="translate(51 60) rotate(-10) scale(.82)"/>
+    <use xlink:href="#tulipe" transform="translate(65 68) rotate(29) scale(.79)"/>
+    <path d="M36 80H69L65 93H40Z" stroke="#9f462f" fill="#c76b3b"/>
+    <use xlink:href="#balcon"/>
+  </g>
+  <g transform="translate(635 15) scale(-1 1) skewY(6)">
+    <use xlink:href="#facade"/>
+    <path d="M34 31H50Q51 55 42 68L47 91H34ZM78 31H64Q63 55 72 68L67 91H78Z" fill="#f5e9cb"/>
+    <path d="M37 34 38 69 37 85M43 33Q44 51 39 69L43 86M74 32V69L75 84M70 32Q68 54 73 68L70 86M34 68H42M72 68H78" stroke-width="1"/>
+    <circle cx="56" cy="84" r="10.5" fill="#f7dba1"/>
+    <path d="M56 77V84L51 87" stroke-width="1.7"/>
+    <use xlink:href="#balcon"/>
+  </g>
+  <path d="M199 51C288 69 419 72 521 57" stroke-width="1.5"/>
+  <use xlink:href="#hirondelle" transform="translate(337 29) rotate(-8) scale(.98)"/>
+  <use xlink:href="#hirondelle" transform="translate(392 26) rotate(22) scale(.75)"/>
+  <use xlink:href="#rameau" transform="translate(17 111)"/>
+  <use xlink:href="#rameau" transform="translate(703 120) scale(-1 .88)"/>
+  <path d="M144 143Q182 149 223 137M151 145 177 150M178 146Q206 145 238 130M575 147Q538 152 504 138M556 148Q539 153 517 150" stroke-width="1.2"/>
+  <use xlink:href="#feuille" transform="translate(195 143) rotate(66) scale(.86)"/>
+  <use xlink:href="#feuille" transform="translate(211 140) rotate(129) scale(.74)"/>
+  <use xlink:href="#feuille" transform="translate(531 146) rotate(-12) scale(.83)"/>
+  <use xlink:href="#feuille" transform="translate(508 139) rotate(8) scale(.8)"/>
+</svg>

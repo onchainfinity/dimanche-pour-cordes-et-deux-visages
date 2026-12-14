@@ -1,0 +1,27 @@
+# Les URL du site portent l'empreinte du contenu. Le document d'entrée
+# reste modifiable, notamment pour le lien public vers le film.
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.(webp|svg|m4a|js|css)(\.br)?$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.(js|css)(\.br)?$">
+    Header merge Vary Accept-Encoding
+  </FilesMatch>
+</IfModule>
+<IfModule mod_mime.c>
+  AddType audio/mp4 .m4a
+  AddType image/webp .webp
+  AddType image/svg+xml .svg
+  AddType text/javascript .js
+  AddType text/css .css
+  <IfModule mod_rewrite.c>
+    AddEncoding br .br
+    RewriteEngine On
+    RewriteCond %{HTTP:Accept-Encoding} "(^|,)\s*br\s*(,|$)" [NC]
+    RewriteCond %{REQUEST_FILENAME}.br -f
+    RewriteRule ^(.+\.(js|css))$ $1.br [L]
+  </IfModule>
+</IfModule>
