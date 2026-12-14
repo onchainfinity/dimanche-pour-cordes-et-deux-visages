@@ -1,0 +1,38 @@
+# Dimanche — pour cordes et deux visages
+
+> *Dimanche*, *Sunday* et *Domenica* sont les trois versions d’un poème d’Onchainfinity en dix-huit strophes. La voix, la musique et un théâtre de papier animé les réunissent dans le livre vivant et le film *To Read Just One*.
+
+Juste avant son passage préféré, un père se penche pour regarder le visage de la personne à qui il fait écouter sa musique. Il restera de lui onze mille heures de musique. Qui se souviendra du bruit de sa chaise sur le carrelage ?
+
+Onchainfinity signe la conception et la direction artistique. La carte « À toi » détaille le travail d’écriture en dialogue avec ChatGPT, la création des voix et de la musique avec Suno, les dessins programmés en C++ avec Cairo et l’animation réalisée avec l’aide de Codex.
+
+## Textes intégraux en Markdown
+
+Chaque fichier reprend les vers, les strophes et la ponctuation de la version correspondante du livre. La lecture ne nécessite ni JavaScript ni lecteur audio.
+
+- [Français · Dimanche — pour cordes et deux visages](https://onchainfinity.art/dimanche-pour-cordes-et-deux-visages/poemes/dimanche.md)
+- [English · Sunday — for Strings and Two Faces](https://onchainfinity.art/dimanche-pour-cordes-et-deux-visages/poemes/sunday.md)
+- [Italiano · Domenica — per archi e due volti](https://onchainfinity.art/dimanche-pour-cordes-et-deux-visages/poemes/domenica.md)
+
+## Livre vivant
+
+« Vivre le Poème » lance la voix et la musique à la page ouverte. Le lecteur peut changer de langue en gardant sa place et afficher les traductions au fil des vers.
+
+- [Ouvrir le livre vivant](https://onchainfinity.art/dimanche-pour-cordes-et-deux-visages/)
+- [Lire Dimanche en silence](https://onchainfinity.art/dimanche-pour-cordes-et-deux-visages/#poeme-fr)
+- [Read Sunday](https://onchainfinity.art/dimanche-pour-cordes-et-deux-visages/#poeme-en)
+- [Leggi Domenica](https://onchainfinity.art/dimanche-pour-cordes-et-deux-visages/#poeme-it)
+- [À toi · Mot de l’artiste et crédits](https://onchainfinity.art/dimanche-pour-cordes-et-deux-visages/Carte%20-%20To%20Read%20Just%20One.html)
+
+## Attribution et licence
+
+L’œuvre est signée « Onchainfinity 2027 ». La licence CC BY-SA 4.0 couvre les éléments originaux de l’édition web dont Onchainfinity détient les droits. Les éléments de tiers conservent leurs licences respectives.
+
+- [Onchainfinity · Site de l’artiste](https://onchainfinity.art/)
+- [Édition web · Code source et attribution](https://github.com/onchainfinity/dimanche-pour-cordes-et-deux-visages)
+- [Creative Commons Attribution – Partage dans les mêmes conditions 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/)
+
+## Optional
+
+- [To Read Just One · Film intégral en trois langues sur YouTube](https://www.youtube.com/watch?v=FwaTnt04ztY)
+- [Poetry Expo 2027 · Versopolis](https://www.versopolis.com/initiative/poetry-expo-27/content/2143/poetry-expo-2027)
