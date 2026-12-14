@@ -318,10 +318,12 @@ function active(t,at){
 // Carton de l'extrait Poetry Expo. Le temps zéro correspond à la fin de
 // chaque prise. La virgule achève sa respiration dans le silence du livre.
 const carton=$('#colophon'),virgule=$('#virguleFin');
+const signatureFin=carton.querySelector('.signature-artiste');
 const suiteFilm=$('#suite-film');
 let finSon=null;
 function fermerGenerique(){
   finSon=null;
+  if(!signatureFin.inert)signatureFin.inert=true;
   if(!suiteFilm.hidden)suiteFilm.hidden=true;
   if(carton.getAttribute('aria-hidden')==='false')carton.setAttribute('aria-hidden','true')
 }
@@ -339,7 +341,10 @@ function generique(t,now,at){
   const souffle=reduce.matches?0:fondu(-.5,1.72)*(1-fondu(1.72,4.66));
   carton.style.setProperty('--nuit',fondu(-4.1,-.36));
   carton.style.setProperty('--fleuron',fondu(-1.36,.49));
-  carton.style.setProperty('--signature',fondu(-.83,.88));
+  const signature=fondu(-.83,.88);
+  carton.style.setProperty('--signature',signature);
+  // Le lien devient actif quand le nom est lisible sur le carton.
+  if(signatureFin.inert!==(signature<.5))signatureFin.inert=signature<.5;
   carton.style.setProperty('--dedicace',.84*fondu(.17,1.88));
   virgule.setAttribute('transform','translate('+(1.27*souffle)+' '+(1-18.64*souffle)+') rotate('+(-6.02*souffle)+') scale('+(1.81*(1+.14*souffle))+')');
   if(carton.getAttribute('aria-hidden')!=='false')carton.setAttribute('aria-hidden','false');
@@ -559,7 +564,8 @@ function openPanel(panel,depuisCarte=null){
     Cinema.open(depuisCarte||language,modal,content)
   }else{
     const licence='<a rel="license noopener noreferrer" target="_blank" href="https://creativecommons.org/licenses/by-sa/4.0/deed.'+language+'">CC BY-SA 4.0</a>';
-    content.innerHTML='<article><p><strong>'+w[21]+'</strong><br>'+w[22]+'</p><p><strong>'+w[23]+'</strong><br>'+w[24]+'</p><p>'+traductions.aide+'</p><p class="auteur">Onchainfinity 2027<br>'+licence+'</p>'+(isFile?'':'<a href="index.html">'+w[25]+' →</a>')+'</article>'
+    const artiste='<a class="signature-artiste" href="https://onchainfinity.art/" target="_blank" rel="noopener noreferrer">Onchainfinity</a>';
+    content.innerHTML='<article><p><strong>'+w[21]+'</strong><br>'+w[22]+'</p><p><strong>'+w[23]+'</strong><br>'+w[24]+'</p><p>'+traductions.aide+'</p><p class="auteur">'+artiste+' 2027<br>'+licence+'</p>'+(isFile?'':'<a href="index.html">'+w[25]+' →</a>')+'</article>'
   }
   modal.showModal();
   if(carte)$('#fermer').focus({preventScroll:true});
@@ -651,11 +657,11 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&expanded)theatre(false);
   if(e.target.matches('input'))return;
   if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(page+(e.key==='ArrowRight'?1:-1))}
-  if(e.code==='Space'&&!e.target.closest('button,.mot')){e.preventDefault();music()}
+  if(e.code==='Space'&&!e.target.closest('a,button,.mot')){e.preventDefault();music()}
 });
 let finger;
 $('#livre').addEventListener('touchstart',e=>{
-  finger=e.touches.length===1&&!e.target.closest('button,footer,.mot')?e.touches[0]:null
+  finger=e.touches.length===1&&!e.target.closest('a,button,footer,.mot')?e.touches[0]:null
 },{passive:true});
 $('#livre').addEventListener('touchend',e=>{
   if(!finger)return;

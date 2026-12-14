@@ -106,6 +106,9 @@ html.silence,html.silence body{background:#0c3534;overflow:hidden;margin:0}
 .fin-lecture{break-inside:avoid;margin-top:2.2em}
 .chaises-lecture{width:7.6em;aspect-ratio:300/128;background:url(lecture/chaises.svg?v=26fa2d6287c5) no-repeat center/contain;margin:0 auto 1.24em}
 .fin-lecture p{font:italic 600 .88em/1.1 var(--corps);color:#30534a}
+a.signature-artiste{color:inherit;font:inherit;text-decoration:none;text-underline-offset:.15em;touch-action:manipulation}
+a.signature-artiste:is(:hover,:focus-visible){text-decoration:underline;text-decoration-thickness:1px}
+a.signature-artiste:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .fin-lecture span{font-style:normal;font-size:.83em;letter-spacing:.045em;margin-left:.22em;color:#895432}
 @media(max-width:760px){
   #silence{--objet:100%;--bord:6.2vw;--largeur:clamp(19px,4.92vw,23px)}
