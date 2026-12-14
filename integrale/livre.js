@@ -557,7 +557,10 @@ function openPanel(panel,depuisCarte=null){
     content.append(frame)
   }else if(film){
     Cinema.open(depuisCarte||language,modal,content)
-  }else content.innerHTML='<article><p><strong>'+w[21]+'</strong><br>'+w[22]+'</p><p><strong>'+w[23]+'</strong><br>'+w[24]+'</p><p>'+traductions.aide+'</p><p class="auteur">Onchainfinity 2027</p>'+(isFile?'':'<a href="index.html">'+w[25]+' →</a>')+'</article>';
+  }else{
+    const licence='<a rel="license noopener noreferrer" target="_blank" href="https://creativecommons.org/licenses/by-sa/4.0/deed.'+language+'">CC BY-SA 4.0</a>';
+    content.innerHTML='<article><p><strong>'+w[21]+'</strong><br>'+w[22]+'</p><p><strong>'+w[23]+'</strong><br>'+w[24]+'</p><p>'+traductions.aide+'</p><p class="auteur">Onchainfinity 2027<br>'+licence+'</p>'+(isFile?'':'<a href="index.html">'+w[25]+' →</a>')+'</article>'
+  }
   modal.showModal();
   if(carte)$('#fermer').focus({preventScroll:true});
   if(film)$('#lancer-film').focus({preventScroll:true});

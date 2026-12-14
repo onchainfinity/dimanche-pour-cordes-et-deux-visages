@@ -5,6 +5,8 @@
 
 *Dimanche*, *Sunday*, *Domenica*. Un poème en dix-huit strophes, trois voix et un théâtre de papier. Le livre vivant de *To Read Just One* est une œuvre d’[Onchainfinity](https://onchainfinity.art).
 
+**[Ouvrir le livre vivant](https://onchainfinity.art/dimanche-pour-cordes-et-deux-visages/)**
+
 ## Entrer dans le livre
 
 - **Vivre le Poème** lance la voix, la musique et le dessin à partir de la page ouverte.
@@ -27,6 +29,16 @@ Ouvrir [le livre](http://127.0.0.1:8000/) dans un navigateur. Le site est prêt 
 
 Servir le dossier à partir d’`index.html` en conservant les chemins des ressources. Le lecteur audio utilise trois pistes M4A. Pour permettre le déplacement dans la musique, choisir un serveur qui accepte les requêtes HTTP par plages d’octets.
 
-Les fichiers `.br` accompagnent les scripts et les styles d’origine. Les règles de cache figurent dans `_headers` et `.htaccess`. Le film intégral est proposé à la demande via YouTube.
+GitHub Pages publie la racine de la branche `main`. Le fichier `.nojekyll` permet de servir le site tel quel. Les fichiers `.br`, `_headers` et `.htaccess` sont destinés aux hébergeurs qui les prennent en charge. Le film intégral est proposé à la demande via YouTube.
 
-La police Cormorant Garamond est distribuée avec sa [licence SIL Open Font License](assets/OFL-Cormorant.txt).
+## Licence et attribution
+
+Onchainfinity met les éléments originaux de cette édition web dont il détient les droits à disposition sous [licence Creative Commons Attribution – Partage dans les mêmes conditions 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.fr). Le [texte intégral de la licence](LICENSE) accompagne le dépôt.
+
+Pour citer l’œuvre, tu peux reprendre cette mention.
+
+> [*Dimanche — pour cordes et deux visages*](https://onchainfinity.art/dimanche-pour-cordes-et-deux-visages/) · [Onchainfinity](https://onchainfinity.art/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+En cas d’adaptation, indique les modifications et partage ta version sous la même licence ou une licence compatible.
+
+Les éléments de tiers conservent leurs conditions propres. La police Cormorant Garamond est distribuée avec sa [licence SIL Open Font License 1.1](assets/OFL-Cormorant.txt).
